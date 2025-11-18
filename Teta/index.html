@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/clouds.png">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">☁️ WeatherNow</a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#forecast">Forecast</a>
+                <a href="#about">About</a>
+                <button class="header-btn">Get Started</button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="card">
+        <div class="search">
+            <input type="text" class="search-bar" placeholder="Enter City Name" spellcheck="false">
+            <button class="search-btn" title="Search"><img src="images/search.png" alt="Search Icon"></button>
+        </div>
+        <div class="error">
+            
+        </div>
+        <div class="weather">
+            <img src="images/rain.png" alt="" class="weather-icon">
+            <h1 class="temp">25°C</h1>
+            <h2 class="city">London</h2>
+            <div class="ditails">
+                <div class="col">
+                    <img src="images/humidity.png" alt="">
+                    <div>
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="images/wind.png" alt="">
+                    <div>
+                        <p class="wind">15 km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 WeatherNow. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/gajuleilla-dot/weather-now.git
+git push -u origin main
